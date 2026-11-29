@@ -1,16 +1,13 @@
-## Hi there 👋
+# Sneha Rathore
 
-<!--
-**Sneha-2371/Sneha-2371** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m an IoT engineer interested in embedded systems and applied AI. I’m currently building Hironyx.
 
-Here are some ideas to get you started:
+**Tools I use** · Python, FastAPI, JavaScript, Jupyter, scikit-learn, Streamlit, and Ollama
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+- **[Volt Vista](https://github.com/Sneha-2371/Volt-Vista-Project-)** — An electricity-monitoring dashboard for meter readings and bulb states, with experimental appliance recognition.
+- **[Customer Churn Prediction](https://github.com/Sneha-2371/Customer-Churn-Prediction)** — A Jupyter notebook that explores telecom churn, engineers features, and compares classification models.
+- **[Vernacular RAG](https://github.com/Sneha-2371/Vernacular-Multimodal-Voice-agentic-RAG-System-v1)** — A Streamlit prototype for asking questions about a government-scheme PDF using ChromaDB and Ollama.
+
+[Find me on LinkedIn](https://www.linkedin.com/in/sneha-rathore-5175ba278/)
